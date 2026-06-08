@@ -1,0 +1,407 @@
+    {
+      "heading": "G9_Problems Leading to Quadratic Equations",
+  "topics": [
+    {
+      "heading": "Problems Leading to Quadratic Equations",
+      "questions": [
+  
+
+  {
+    "questionNo": 1,
+    "question": [
+      "The length of a rectangular garden is 6 metres longer than its width. If the width is represented by 'x', what is the algebraic expression for the area of the garden?"
+    ],
+    "options": [
+      "x² + 6",
+      "x² + 6x",
+      "2x + 6",
+      "6x²"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "Two numbers have a sum of 40. If one of the numbers is 'y', write an algebraic expression for the product of the two numbers.",
+      "<br>Product = y(______ - y)"
+    ],
+    "input": [""] ,
+    "answer": ["40"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Two consecutive positive integers are multiplied together. Their product is 110. Form a quadratic equation to find the smaller of the two integers."
+    ],
+    "options": [
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The sum of the squares of two consecutive integers is 145. If the smaller integer is 'm', which of the following equations correctly represents this situation?"
+    ],
+    "options": [
+      "m² + (m + 1)² = 145",
+      "m² + m² + 1 = 145",
+      "(2m + 1)² = 145",
+      "m² + (m + 2)² = 145"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "A right-angled triangle has a base of 'y' cm and a height of 'y - 5' cm. If the area is 42 cm², what is the initial equation before simplifying?",
+      "<br>______ = ",
+      {
+        "fraction": {
+          "whole": "",
+          "numerator": "y(y - 5)",
+          "denominator": "2"
+        }
+      }
+    ],
+    "input": [""] ,
+    "answer": ["42"]
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Two numbers have a sum of 15 and a product of 56. By forming a quadratic equation, find the two numbers."
+    ],
+    "options": [
+      "10 and 5",
+      "14 and 1",
+      "8 and 7",
+      "12 and 3"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "The product of two consecutive positive multiples of 4 is 320. Find the smaller multiple.",
+      "<br>The smaller multiple is ______."
+    ],
+    "input": [""] ,
+    "answer": ["16"]
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "I think of a number m. I add 5 to the number and then multiply the total by the original number. The result is exactly 84. Find the positive value of m.",
+      "<br>The positive value of m is ______."
+    ],
+    "input": [""] ,
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "The difference between the squares of two numbers is 48. The square of the smaller number is exactly 2 times the larger number. Find the larger number."
+    ],
+    "options": [
+      "6",
+      "8",
+      "12",
+      "16"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "When exactly six times a positive number is subtracted from the square of that same number, the result is 55. By forming a quadratic equation, find the positive number."
+    ],
+    "options": [
+      "11",
+      "10",
+      "5",
+      "8"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "The product of a number \"3 less than w\" and a number \"7 more than twice w\" is exactly zero. Write this condition as an algebraic equation and find the two possible values for w."
+    ],
+    "options": [
+      [
+        "w = -3 or w = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "7",
+            "denominator": "2"
+          }
+        }
+      ],
+      [
+        "w = 3 or w = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "7",
+            "denominator": "2"
+          }
+        }
+      ],
+      [
+        "w = 3 or w = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "2",
+            "denominator": "7"
+          }
+        }
+      ],
+      [
+        "w = -3 or w = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "2",
+            "denominator": "7"
+          }
+        }
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "One positive number is 4 greater than another positive number. When 12 is added to the square of the smaller number, the result is exactly 3 times the larger number. Find the value of the smaller number.",
+      "<br>The smaller number is ______."
+    ],
+    "input": [""] ,
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "When 5 is added to a certain positive number, and that entire result is then squared, the final answer is 169. What was the original positive number?"
+    ],
+    "options": [
+      "8",
+      "13",
+      "18",
+      "12"
+    ],
+    "answer": 0
+  },
+  
+  {
+    "questionNo": 14,
+    "question": [
+      "You are designing a rectangular computer monitor screen. The width of the screen must be exactly 10 cm greater than its height to maintain a cinematic ratio. If the total area of the screen must be 1200 cm², find the height of the monitor."
+    ],
+    "options": [
+      "20 cm",
+      "30 cm",
+      "40 cm",
+      "50 cm"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "A gardener is measuring a rectangular garden bed. The length of the bed is 5 metres more than twice its width. If the total area covered by the bed is 33 m², what is the length of the garden bed?"
+    ],
+    "options": [
+      "3 m",
+      "11 m",
+      "7 m",
+      "15 m"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "A closed rectangular wooden box has a square base with a side length of 'x' cm and a fixed height of 5 cm. The total surface area of the box (including the top, bottom, and all four sides) is 288 cm². By forming an equation for the total surface area, find the base length 'x'."
+    ],
+    "options": [
+      "6 cm",
+      "7 cm",
+      "8 cm",
+      "9 cm"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "The hypotenuse of a right-angled triangle is 17 cm. The difference between the lengths of the other two sides is 7 cm. Find the length of the shortest side.",
+      "<br>The shortest side is ______ cm."
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "A right-angled triangle has a base of x cm, a height of (x + 7) cm, and a hypotenuse of (x + 9) cm. By using Pythagoras' Theorem, find the exact value of x.",
+      "<br>x = ______ cm"
+    ],
+    "input": [""],
+    "answer": ["8"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "A group of colleagues decided to split a $240 bill equally at a cafe. If there had been 4 more people in the group, each person would have paid $5 less. Let the original number of colleagues be 'x'. Which equation correctly models this scenario to find 'x'?"
+    ],
+    "options": [
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "240",
+            "denominator": "x"
+          }
+        },
+        " - ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "240",
+            "denominator": "(x + 4)"
+          }
+        },
+        " = 5"
+      ],
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "240",
+            "denominator": "(x + 4)"
+          }
+        },
+        " - ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "240",
+            "denominator": "x"
+          }
+        },
+        " = 5"
+      ],
+      [
+        "240x - 240(x + 4) = 5"
+      ],
+      [
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "(x + 4)",
+            "denominator": "240"
+          }
+        },
+        " - ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "x",
+            "denominator": "240"
+          }
+        },
+        " = 5"
+      ]
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "At a local chess tournament, every player played a match with every other player exactly once. If there were exactly 190 total games played, how many players entered the tournament?"
+    ],
+    "options": [
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 21,
+    "question": [
+      "A train travels a distance of 120 km from the central station to a rural town at a uniform speed. If the speed had been 20 km/h faster, the journey would have taken exactly 1 hour less. Find the original speed of the train."
+    ],
+    "options": [
+      "30 km/h",
+      "40 km/h",
+      "50 km/h",
+      "60 km/h"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 22,
+    "question": [
+      "The product of a girl's age 3 years ago and her age 4 years from now is exactly 60. Form a quadratic equation to find her current age."
+    ],
+    "options": [
+      "6 years old",
+      "8 years old",
+      "10 years old",
+      "12 years old"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 23,
+    "question": [
+      "A boy is 'x' years old. His mother's age is exactly the square of the boy's age. The father is 3 years older than the mother. If the sum of all three of their ages is exactly 81 years, how old is the boy?"
+    ],
+    "options": [
+      "4 years old",
+      "5 years old",
+      "6 years old",
+      "7 years old"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 24,
+    "question": [
+      "A craftsman finds that his daily profit, P, in dollars, is given by the relationship P = 50x - x², where 'x' is the number of handmade vases created per day. Find the number of vases that must be created to make exactly $400 in profit."
+    ],
+    "options": [
+      "10 or 40 vases",
+      "20 or 30 vases",
+      "15 or 35 vases",
+      "25 vases only"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 25,
+    "question": [
+      "When a model rocket is launched directly upwards, its height 'h' in metres above the ground is given by h = 40t - 5t², where 't' is the time in seconds after launch. After how many seconds is the rocket exactly 60 metres above the ground?",
+      "<br>It is at 60 metres after ______ seconds and again after ______ seconds."
+    ],
+    "input": ["", ""],
+    "answer": ["2", "6"]
+  }
+
+
+
+]
+
+
+    }
+  ]
+}
